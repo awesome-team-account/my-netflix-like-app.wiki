@@ -1,4 +1,4 @@
-# Page structure / types (not navigation)
+# Pages structure / types (not navigation)
 - Home (browse, personal feed)
 - Browse
   - Genre (categories, tags, other props, etc)
