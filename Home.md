@@ -1,1 +1,1 @@
-Welcome to the my-netflix-like-app wiki!
+You're in the right place.
