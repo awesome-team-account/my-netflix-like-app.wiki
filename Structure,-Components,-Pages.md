@@ -1,10 +1,10 @@
-# Pages structure (not navigation)
+# Page structure / types (not navigation)
 - Home (browse, personal feed)
 - Browse
   - Genre (categories, tags, other props, etc)
   - Person (cast, creator, etc)
 - Search (text search)
-
+- My list (favorite)
 
 # Components structure
 - [MyHeader](#MyHeader)
