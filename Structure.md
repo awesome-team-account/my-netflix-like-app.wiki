@@ -19,7 +19,7 @@
   - Person (cast, creator, etc)
 - Search (text search)
 
-# Components
+# Components structure
 - [MyHeader](#MyHeader)
   - [MySearch](#MySearch)
   - [MyProfileMenu](#MyProfileMenu)
