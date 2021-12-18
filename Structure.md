@@ -23,6 +23,7 @@
 - [MyHeader](#MyHeader)
   - [MySearch](#MySearch)
   - [MyProfileMenu](#MyProfileMenu)
+  - [MyNotifications](#MyNotifications)
 - [MyBillboard](#MyBillboard)
 - [MySlider](#MySlider)
   - [MyMiniCard](#MyMiniCard)
