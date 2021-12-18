@@ -1,14 +1,28 @@
-# Pages structure / types (not navigation)
-- Home (browse, personal feed)
+# Pages
+- Auth
+- Home
+- TV Shows
+- Movies
+- New & Popular
+- My List
+- Search
+- Title. Отображается [MyPreviewModal](#MyPreviewModal) с конкретным тайтлом (фоном под окном идет предыдущая страница).
+- Manage profiles
+- Account
+
+# Views
+- Auth
 - Browse
+  - Home (personal feed)
+  - My list (favorite)
   - Genre (categories, tags, other props, etc)
   - Person (cast, creator, etc)
 - Search (text search)
-- My list (favorite)
 
-# Components structure
+# Components
 - [MyHeader](#MyHeader)
   - [MySearch](#MySearch)
+  - [MyProfileMenu](#MyProfileMenu)
 - [MyBillboard](#MyBillboard)
 - [MySlider](#MySlider)
   - [MyMiniCard](#MyMiniCard)
@@ -32,6 +46,12 @@
 
 ## MySearch
 Строка поиска. Сужается-расширяется. После ввода текста перекидывает на страницу поиска.
+
+## MyProfileMenu
+Меню-выпадайка профиля. Профили, аккаунт, логаут и т. п.
+
+## MyNotifications
+Выпадайка оповещений. Содержит список тайтлов с картинкой и ссылкрй на страницу title.
 
 ## MyBillboard
 Контейнер в начале страницы с резиновыми трейлером и горизонтальным постером на фоне. еще содержит аннотацию, кнопки навигации.
