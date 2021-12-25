@@ -21,6 +21,7 @@
 
 # Components structure
 - [MyHeader](#MyHeader)
+  - [MyNavigation](#MyNavigation)
   - [MySearch](#MySearch)
   - [MyProfileMenu](#MyProfileMenu)
   - [MyNotifications](#MyNotifications)
@@ -43,7 +44,10 @@
 # Components
 ## MyHeader
 Лого, навигация, профиль-выпадайка, поиск, уведомления. Sticky.
-Разделы навигации: главная, сериалы, фильмы, новое и популярное, мой лист (избранное).
+
+## MyNavigation
+Навигация в хедере. На маленьких экранах превращается в выпадайку.
+Разделы: главная, сериалы, фильмы, новое и популярное, мой лист (избранное).
 
 ## MySearch
 Строка поиска. Сужается-расширяется. После ввода текста перекидывает на страницу поиска.
