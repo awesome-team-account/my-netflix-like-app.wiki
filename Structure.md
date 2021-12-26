@@ -1,14 +1,30 @@
 # Pages
+## Primary
 - Auth
 - Home
 - TV Shows
 - Movies
-- New & Popular
 - My List
 - Search
 - Title. Отображается [MyPreviewModal](#MyPreviewModal) с конкретным тайтлом (фоном под окном идет предыдущая страница).
-- Manage profiles
 - Account
+
+## Secondary (делаем опционально)
+- New & Popular
+- Manage profiles
+- Audio and Subtitles (Поиск)
+- Audio Description (Поиск)
+- Help Center (Отдельный портал. FAQ с поиском, обратная связь, информация о компании, правила и т. п.)
+- Gift Cards (Активация подарочной карты)
+- Media Center (Отдельный портал. Новости и поиск по анонсам на несколько месяцев вперед)
+- Investor Relations (Портал для инвесторов, похоже на корпоративный сайт)
+- Jobs (Портал для соискателей)
+- Terms of Use (страница - часть Help Center)
+- Privacy (страница - часть Help Center)
+- Legal Notices (страница - часть Help Center)
+- Cookie Preferences
+- Corporate Information (страница - часть Help Center)
+- Contact Us (страница - часть Help Center)
 
 # Views
 - Auth
