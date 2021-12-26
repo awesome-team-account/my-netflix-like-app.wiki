@@ -10,7 +10,8 @@
 - Account
 - Error page
 
-## Secondary (делаем опционально)
+## Secondary
+(опционально)
 - New & Popular
 - Manage profiles
 - Audio and Subtitles (Поиск)
@@ -40,9 +41,12 @@
 # Components structure
 - [MyHeader](#MyHeader)
   - [MyNavigation](#MyNavigation)
+    - [MyDropdownMenu](#MyDropdownMenu)
   - [MySearch](#MySearch)
   - [MyProfileMenu](#MyProfileMenu)
+    - [MyDropdownMenu](#MyDropdownMenu)
   - [MyNotifications](#MyNotifications)
+    - [MyDropdownMenu](#MyDropdownMenu)
 - [MyBillboard](#MyBillboard)
 - [MySlider](#MySlider)
   - [MyMiniCard](#MyMiniCard)
@@ -64,17 +68,17 @@
 Лого, навигация, профиль-выпадайка, поиск, уведомления. Fixed.
 
 ## MyNavigation
-Навигация в хедере. На маленьких экранах превращается в выпадайку.
+Навигация в хедере. На маленьких экранах превращается в выпадайку (+[MyDropdownMenu](#MyDropdownMenu)).
 Разделы: главная, сериалы, фильмы, новое и популярное, мой лист (избранное).
 
 ## MySearch
 Строка поиска. Сужается-расширяется. После ввода текста перекидывает на страницу поиска.
 
 ## MyProfileMenu
-Меню-выпадайка профиля. Профили, аккаунт, логаут и т. п.
+Меню-выпадайка профиля (+[MyDropdownMenu](#MyDropdownMenu)). Профили, аккаунт, логаут и т. п.
 
 ## MyNotifications
-Выпадайка оповещений. Содержит список тайтлов с картинкой и ссылкрй на страницу title.
+Выпадайка оповещений (+[MyDropdownMenu](#MyDropdownMenu)). Содержит список тайтлов с картинкой и ссылкой на страницу title.
 
 ## MyBillboard
 Контейнер в начале страницы с резиновыми трейлером и горизонтальным постером на фоне. еще содержит аннотацию, кнопки навигации.
@@ -112,6 +116,9 @@
 
 ## MyMiniCardList
 Отображается в режиме отображения "без слайдеров" нас страницах категорий / тегов. Каждая строка списка по сути выглядит как строка слайдера, но без его функционала (кроме функционала появления модалок при наведении курсора). Бесконечная прокрутка.
+
+## MyDropdownMenu
+Общий компонент для выпадаек.
 
 ## MyVideoPlayer 
 Самое главное. Сам видеоплеер. На всю страницу, резиновый. Аннотация всплывает если поставить ан паузу и убрать фокус.
