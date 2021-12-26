@@ -8,6 +8,7 @@
 - Search
 - Title. Отображается [MyPreviewModal](#MyPreviewModal) с конкретным тайтлом (фоном под окном идет предыдущая страница).
 - Account
+- Error page
 
 ## Secondary (делаем опционально)
 - New & Popular
@@ -34,6 +35,7 @@
   - Genre (categories, tags, other props, etc)
   - Person (cast, creator, etc)
 - Search (text search)
+- Error
 
 # Components structure
 - [MyHeader](#MyHeader)
