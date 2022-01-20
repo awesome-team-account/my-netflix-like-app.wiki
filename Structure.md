@@ -51,6 +51,7 @@
   - [MyBillboardPlayer](#MyBillboardPlayer)
 - [MySlider](#MySlider)
   - [MyMiniCard](#MyMiniCard)
+  - [MySliderHandle](#MySliderHandle)
 - [MyPreviewModal](#MyPreviewModal)
   - [MyTrailerPlayer](#MyTrailerPlayer)
   - [MyEpisodeList](#MyEpisodeList)
@@ -89,6 +90,9 @@
 
 ## MySlider
 Один из основных компонентов. Горизонтальный слайдер изображений. Есть не-интерактивная пагинация. Прокручивается по кругу. Есть заголовок-ссылка на раздел по теме. Есть анимация-скелетон при подгрузке.
+
+## MySliderHandle
+Стрелка в слайдере
 
 ## MyMiniCard
 Карточка с изображением (превью) в составе [MySlider](#MySlider). Есть индикатор просмотренности.
